@@ -1,6 +1,6 @@
 # Editing text
 
-The text processor for this template is `text-process-classic`, which works very similarly to circles' `textprocess_v2`.
+The text processor for this template is `text-process-classic` included in [FE-PyTools](https://github.com/StanHash/FE-PyTools) (available here as a submodule). It works very similarly to circles' `textprocess_v2`.
 
 The reason it is called "classic" is because I originally used another textprocess clone that I just called `text-process` that was even more ingrained to make-based things (it would just generate an installer and let make handle the rest), but eventually I decided to write a version that would be usable in classic buildfiles (which would cache processed files to improve build times). Changes in how I handled dependency analysis made it so that I eventually needed to ditch the original so this became the main variant I used.
 
