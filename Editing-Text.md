@@ -39,3 +39,5 @@ The format is more or less exactly the same as the one from `textprocess_v2`, wh
 ```
 
 **Note**: One notable difference (in fact, the only one off the top of my head) between `text-process-classic` and `textprocess_v2` is that included files are searched for relative to the folder in which the current file reside, as opposed to the root folder all the time.
+
+By default, the `TextMain.txt` files comes with a dummy text entry that you may or may not want to remove. I personally keep it as it is an useful thing to have for temporary/testing text, and since it is mapped to entry `0x0903` is also serves as a nice anchor for automatic ids past it (since `0x0903` is the first story text id in FE8U).
