@@ -14,6 +14,8 @@ The makefile segment `Writans.mak` is what defines the make rule for making the 
 
 The default `Main.event` includes `Writans/Text.event` by default. Removing the include will make the text installer not generate.
 
+Note that this text system expects the user to provide their own anti-huffman patch. For FE8U, it is included in pretty much every variant of the `_FE8EssentialFixes.event` file ([for example, get the one from the FEU Skill System](https://github.com/FireEmblemUniverse/SkillSystem_FE8/blob/master/Engine%20Hacks/_FE8EssentialFixes.event)).
+
 ## Text format
 
 The format is more or less exactly the same as the one from `textprocess_v2`, which is to say:
