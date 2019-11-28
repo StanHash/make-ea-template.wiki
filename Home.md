@@ -56,4 +56,6 @@ Thankfully that's relatively easy. You just need to put the following items in t
 
 And, finally, you need yourself a ROM. Grab yourself a FE8U ROM and put it in the root of this project folder, under the name `FE8U.gba`.
 
-Phew, we're done! Now you can open your (MSYS2, on Windows) terminal, go to this project folder and type `make hack`. If everything went according to plan, this should have made you a `HACK.gba` ROM... that is identical to vanilla FE8U. Well yea this template doesn't actually include any kind of hackery yet, that's for you to provide! =)
+Phew, we're done! Now you can open your (MSYS2, on Windows) terminal, go to this project folder and type `make hack`. If everything went according to plan, this should have made you a `HACK.gba` ROM... that is almost[*] identical to vanilla FE8U. Well yea this template doesn't actually include much hackery yet, that's for you to provide! =)
+
+[*]: The template provides a dummy text entry for demonstration purposes. Other than that it installs nothing.
